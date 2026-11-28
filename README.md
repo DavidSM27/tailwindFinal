@@ -22,7 +22,8 @@ npm run build   # producción
 index.html        → fuentes de Google y tema inicial según el sistema
 vite.config.js    → plugin de Tailwind v4
 src/index.css     → @import, @custom-variant dark y @theme (tokens + animación)
-src/App.jsx       → toda la landing
+src/App.jsx       → monta los componentes en orden
+src/components/   → un componente por sección (Navbar, Hero, Datos, Ventajas, Rutas, Unete, Footer)
 src/main.jsx      → punto de entrada
 ```
 
