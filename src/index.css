@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Modo oscuro manual: se activa con la clase .dark en <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Color: papel/tinta para el tema claro, asfalto/carbón para el oscuro */
+  --color-papel: #f5f1e8;
+  --color-tinta: #1c1917;
+  --color-asfalto: #16161d;
+  --color-carbon: #24242e;
+  --color-piedra: #57534e; /* texto secundario sobre papel (6.9:1) */
+  --color-niebla: #a8a29e; /* texto secundario sobre asfalto (7.4:1) */
+  --color-hinomaru: #c41e3a; /* rojo de marca sobre papel (5.2:1) */
+  --color-neon: #ff5c74; /* rojo de marca sobre asfalto (6.1:1) */
+  --color-ambar: #f2c14e; /* solo decoración */
+
+  /* Tipografía */
+  --font-display: "Bebas Neue", sans-serif;
+  --font-sans: "Space Grotesk", sans-serif;
+
+  /* Espaciado y radios con nombre */
+  --spacing-seccion: 5rem;
+  --radius-tarjeta: 1.25rem;
+
+  /* BONUS: animación de entrada → genera la utilidad animate-entrada */
+  --animate-entrada: entrada 0.7s ease-out both;
+  @keyframes entrada {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
